@@ -4,9 +4,12 @@ import (
 	"html/template"
 	"net/http"
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 	"strconv"
 >>>>>>> origin/templates/book
+=======
+>>>>>>> origin/templates/contact
     "main/data"
 )
 
@@ -16,6 +19,7 @@ var books = []data.Book{
     {3, "The Pragmatic Programmer", "Andrew Hunt", 1999},
 }
 
+<<<<<<< HEAD
 func HomeHandler(w http.ResponseWriter, r *http.Request) {
     tmpl := template.Must(template.ParseFiles("templates/home.html"))
     tmpl.Execute(w, books)
@@ -49,3 +53,9 @@ func BookHandler(w http.ResponseWriter, r *http.Request) {
     tmpl := template.Must(template.ParseFiles("templates/book.html"))
     tmpl.Execute(w, selected)
 }
+=======
+func ContactHandler(w http.ResponseWriter, r *http.Request) {
+    tmpl := template.Must(template.ParseFiles("templates/contact.html"))
+    tmpl.Execute(w, nil)
+}
+>>>>>>> origin/templates/contact
